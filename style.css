@@ -958,3 +958,9 @@ html {
         display: flex;
     }
 }
+
+@media (max-width: 768px) {
+    nav ul.active {
+        display: flex;
+    }
+}
